@@ -1,5 +1,7 @@
 [English](README.md) | [日本語](README.ja.md)
 
+***本リポジトリは [CSharpTools](../../../CSharpTools) に移動しました。***
+
 # Screen Lock Suppresssor
 
 定期的にマウスを動かし画面ロックやスクリーンセーバーを抑制するツール。

@@ -1,5 +1,7 @@
 [English](README.md) | [日本語](README.ja.md)
 
+***This repository has moved to [CSharpTools](../../../CSharpTools).***
+
 # Screen Lock Suppresssor
 
 A tool to suppress screen-locks and screensavers by periodically moving the mouse.
